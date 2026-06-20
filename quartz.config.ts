@@ -13,7 +13,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "es-ES",
-    baseUrl: "sosiristseng.github.io/template-quartz",
+    baseUrl: "juanbosco462-cyber.github.io/Camag-ey_que_no_Conoces",
     ignorePatterns: ["private", "_templates", ".obsidian"],
     defaultDateType: "created",
     theme: {
